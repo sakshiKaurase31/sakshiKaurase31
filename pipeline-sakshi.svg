@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 140" width="1280" height="140" role="img" aria-label="Data workflow: Raw Data to Pandas to SQL to Power BI and Folium">
+  <defs>
+    <style>
+      .title {
+        font-family: 'Bahnschrift', 'Inter', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif;
+      }
+      .sub {
+        font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      }
+    </style>
+  </defs>
+
+  <!-- Flat Slate-Navy Surface -->
+  <rect width="1280" height="140" fill="#0F172A" />
+
+  <!-- Continuous Horizontal Rail -->
+  <line x1="64" y1="54" x2="1216" y2="54" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Subtle Data Pulse Along Rail -->
+  <circle cx="64" cy="54" r="3" fill="#38BDF8">
+    <animate attributeName="cx" values="64;1024" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1" />
+    <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.08;0.92;1" dur="6s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Node 1: Raw Data (Coral) -->
+  <line x1="64" y1="54" x2="64" y2="74" stroke="#FB7185" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="64" cy="54" r="8" fill="#0F172A" stroke="#FB7185" stroke-width="1.5" />
+  <circle cx="64" cy="54" r="3.5" fill="#FB7185" />
+  <text x="64" y="34" class="title" fill="#F8FAFC" font-size="16" font-weight="600" letter-spacing="0.2">Raw Data</text>
+  <text x="64" y="92" class="sub" fill="#94A3B8" font-size="12.5">23,201 postings · mixed surveys</text>
+  <text x="64" y="110" class="sub" fill="#64748B" font-size="12">61,920 GPS pings · 10k logs</text>
+
+  <!-- Node 2: Pandas (Cobalt) -->
+  <line x1="384" y1="54" x2="384" y2="74" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="384" cy="54" r="8" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" />
+  <circle cx="384" cy="54" r="3.5" fill="#38BDF8" />
+  <text x="384" y="34" class="title" fill="#F8FAFC" font-size="16" font-weight="600" letter-spacing="0.2">Pandas</text>
+  <text x="384" y="92" class="sub" fill="#94A3B8" font-size="12.5">URL deduping · unit cleanup</text>
+  <text x="384" y="110" class="sub" fill="#64748B" font-size="12">Power Query · missing-value rules</text>
+
+  <!-- Node 3: SQL (Amber) -->
+  <line x1="704" y1="54" x2="704" y2="74" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="704" cy="54" r="8" fill="#0F172A" stroke="#FBBF24" stroke-width="1.5" />
+  <circle cx="704" cy="54" r="3.5" fill="#FBBF24" />
+  <text x="704" y="34" class="title" fill="#F8FAFC" font-size="16" font-weight="600" letter-spacing="0.2">SQL</text>
+  <text x="704" y="92" class="sub" fill="#94A3B8" font-size="12.5">140,551-row star schema</text>
+  <text x="704" y="110" class="sub" fill="#64748B" font-size="12">CTEs · DENSE_RANK() · SQLite</text>
+
+  <!-- Node 4: Power BI & Folium (Emerald) -->
+  <line x1="1024" y1="54" x2="1024" y2="74" stroke="#34D399" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="1024" cy="54" r="8" fill="#0F172A" stroke="#34D399" stroke-width="1.5" />
+  <circle cx="1024" cy="54" r="3.5" fill="#34D399" />
+  <text x="1024" y="34" class="title" fill="#F8FAFC" font-size="16" font-weight="600" letter-spacing="0.2">Power BI &amp; Folium</text>
+  <text x="1024" y="92" class="sub" fill="#94A3B8" font-size="12.5">_Measures DAX · slicers</text>
+  <text x="1024" y="110" class="sub" fill="#64748B" font-size="12">Zoomable route maps</text>
+</svg>
